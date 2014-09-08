@@ -6,7 +6,4 @@ The Washington Public Lands Application maps were designed using [Mapbox Studio]
 
 ## Prerequisites
 
-* Mapbox Studio is installed.  The easiest way to get started is to use one of the compiled binary installs:
-** 
-** Windows
-** Linux
+* Mapbox Studio is installed.  The easiest path is to use the installs provided on the [MapBox Website](www.mapbox.com/mapbox-studio).
