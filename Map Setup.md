@@ -35,3 +35,7 @@ The Smartmine team created one Esri Shapefile from the Washington Public Lands G
 * Download a copy of the data referenced by the mapping application here: [Public Lands Data](http://s3-us-west-2.amazonaws.com/rcopubliclandsdata/rco_publiclands_parcels_071514.zip).
 
 To upload the 
+
+## Public Lands Vector Map Tile Settings
+
+The Public Lands Vector data is tiled from zoom level 4 - 14.
