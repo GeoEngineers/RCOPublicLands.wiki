@@ -32,4 +32,4 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 
 The Smartmine team created one Esri Shapefile from the Washington Public Lands Geodatabase.  The Shapefile references taxlot data developed by the team at the [University of Washington College of Forestry](http://www.ruraltech.org/gis/parcels/).  The MapBox TileMill Vector Data Source needs to be generated referencing this shapefile.  
 
-* Download a copy of the data referenced by the mapping application here.
+* Download a copy of the data referenced by the mapping application [Public Lands Data](http://s3-us-west-2.amazonaws.com/rcopubliclandsdata/rco_publiclands_parcels_071514.zip).
