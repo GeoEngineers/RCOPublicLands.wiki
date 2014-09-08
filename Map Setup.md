@@ -28,4 +28,4 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 |   |   |   |   |
 |   |   |   |   |
 
-# Setting up the Map Projects
+##  Setting up the Map Projects
