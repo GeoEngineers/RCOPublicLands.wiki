@@ -7,3 +7,8 @@ The Washington Public Lands Application maps were designed using [Mapbox Studio]
 ## Prerequisites
 
 * Mapbox Studio is installed.  The easiest path is to use the installs provided on the [MapBox Website](www.mapbox.com/mapbox-studio).
+* Mapbox Hosting Account.  You will need at least the Standard plan.
+
+## Maps Referenced via the Application
+
+There are several MapBox maps referenced via the application.  The SmartMine team had to separate each analysis layer in order to be able to support a more GIS layer table of contents control.
