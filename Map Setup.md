@@ -14,8 +14,16 @@ The Washington Public Lands Application maps were designed using [Mapbox Studio]
 There are several MapBox maps referenced via the application.  The SmartMine team had to separate each analysis layer in order to be able to support a more GIS layer table of contents control.
 
 
-| Mapbox Project Name  |  Description | Thumbnail |
-|---|---|--|
-|   |   |  |
-|   |   |  |
-|   |   |  |
+| Mapbox Project  |  URL   | Description  | Thumbnail  |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
