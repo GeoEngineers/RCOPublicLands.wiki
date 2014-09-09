@@ -38,4 +38,4 @@ To upload the
 
 ## Public Lands Vector Map Tile Settings
 
-The Public Lands Vector data is tiled from zoom level 4 - 14.
+The Public Lands Vector data is tiled from zoom level 5 - 15.
