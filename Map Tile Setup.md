@@ -25,7 +25,17 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Washington City/County  |   eeheiser.ow1jdcxr
 | Washington GLOBAL All Layers  | eeheiser.32g1fw29 
 
+**Land Use Category**
 
+| Mapbox Project  |  Map ID   | 
+|---|---|
+| Washington Federal Lands  | eeheiser.14fv42t9  
+| Washington State Parks   | eeheiser.z4mwjyvi  
+| Washington DFW  |   eeheiser.2meoecdi
+| Washington DNR Aquatic  |   eeheiser.l1a1c3di
+| Washington DNR Uplands  |   eeheiser.nzflayvi
+| Washington City/County  |   eeheiser.ow1jdcxr
+| Washington GLOBAL All Layers  | eeheiser.32g1fw29 
 ##  Setting up the Map Projects
 
 The Smartmine team created one Esri Shapefile from the Washington Public Lands Geodatabase.  The Shapefile references taxlot data developed by the team at the [University of Washington College of Forestry](http://www.ruraltech.org/gis/parcels/).  The MapBox TileMill Vector Data Source needs to be generated referencing this shapefile.  
