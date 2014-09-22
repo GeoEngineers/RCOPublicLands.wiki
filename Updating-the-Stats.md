@@ -1,16 +1,16 @@
 To update the statistics follow the steps below. 
 
-1. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your file explorer.
+1. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your **file explorer**.
 
 2. If you have new csv files for the statistics, add them to this folder.
 
 3. Find the **generatejson.js** file in this folder and open it in a text editor.
 
-4. Update the "**targetData**" json variable with your new csv targets for each type. There will be a **csvTarget** variable for each type (Congressional, Counties, Legistlative, Wrias, Statewide).
+4. Update the "**targetData**" json variable (at line 9) with your new csv targets for each type. There will be a **csvTarget** variable for each type (Congressional, Counties, Legistlative, Wrias, Statewide).
 
-5. You can also update the **fileName** variable to change the name of the newly created json file.
+5. You can also update the **fileName** variable to change the name of json file that will be created in the process.
 
-5. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your command console
+5. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your **command console**.
 
 6. Run the following commands to update each type: (You can just run a single type if you wish.)
     node generatejson.js counties
@@ -21,9 +21,9 @@ To update the statistics follow the steps below.
  
  *If you have any problems running these commands, check your csv files to make sure they are delimited with commas and that their structure matches the previous csv files that are in this folder. The statewide csv should have 3 columns in the order of Acres, Acquisition Cost, and Agency. The other types will have an order of Acres, Acquisition Cost, Name, and Agency. The code also assumes that first line has headers, if your files do not have headers, update line 84 in generatejson.js to "if(count > -1)".
 
-7. After your new file(s) are created navigate to **\RCOPublicLands\scripts\appClient\src\extensions** in your file explorer.
+7. After your new file(s) are created navigate to **\RCOPublicLands\scripts\appClient\src\extensions** in your **file explorer**.
 
-8. Find the **washington_stats.js** file in this folder and open it in a text editor.
+8. Find the **washington_stats.js** file in this folder and open it in a **text editor**.
 
 9. On lines 13 - 17 are the variables for each type
 BootstrapVars.sums_statewide
@@ -32,4 +32,4 @@ BootstrapVars.sums_congressional_districts
 BootstrapVars.sums_wria
 BootstrapVars.sums_legdistricts
 
-10. Update each of these variables with the json from each file that you created or updated by running your commands. 
+10. Update each of these variables with the json from each file that you created. 
