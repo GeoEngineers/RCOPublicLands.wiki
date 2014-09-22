@@ -13,7 +13,7 @@ The Washington Public Lands Application maps were designed using [Mapbox TileMil
 
 There are several MapBox maps referenced via the application.  The SmartMine team had to separate each analysis layer in order to be able to support a more GIS layer table of contents control.
 
-Owner Category
+**Owner Category**
 
 | Mapbox Project  |  Map ID   | Filter  | Thumbnail  |
 |---|---|---|---|
