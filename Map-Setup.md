@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The Washington Public Lands Application maps were designed using [Mapbox Studio](https://github.com/mapbox/mapbox-studio).  The maps can be styled using Mapbox Studio and hosted on MapBox or via hosting your own tile server.
+The Washington Public Lands Application maps were designed using [Mapbox TileMill](https://www.mapbox.com/tilemill/).  The maps can be styled using Mapbox TileMill and hosted on MapBox or via hosting your own tile server.
 
 ## Prerequisites
 
-* Mapbox Studio is installed.  The easiest path is to use the installs provided on the [MapBox Website](www.mapbox.com/mapbox-studio).
+* Mapbox TileMill is installed.  The easiest path is to use the installs provided on the [MapBox Website](https://www.mapbox.com/tilemill/).
 * Mapbox Hosting Account.  You will need at least the Standard plan.
 
 ## Maps Referenced via the Application
@@ -16,7 +16,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 
 | Mapbox Project  |  URL   | Description  | Thumbnail  |
 |---|---|---|---|
-|   |   |   |   |
+| Washington Federal Lands  |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
