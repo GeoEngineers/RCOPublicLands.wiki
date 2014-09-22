@@ -14,3 +14,5 @@ All overlay layers are .geojson files.
 | [Leg Districts](https://github.com/GeoEngineers/RCOPublicLands/blob/master/scripts/appClient/src/extensions/legislative_districts.geojson)  |  District_N |
 | [Congressional Districts](https://github.com/GeoEngineers/RCOPublicLands/blob/master/scripts/appClient/src/extensions/congressional_districts.geojson)  |  District_N |
 |   |   |
+
+Please refer to the [Feature Conversion](http://resources.arcgis.com/en/help/main/10.2/index.html#//001200000058000000) Toolbox via ArcGIS Desktop to convert a Featureclass to a .geojson file.
