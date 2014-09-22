@@ -4,6 +4,10 @@
 
 The Washington Public Lands Application maps were designed using [Mapbox TileMill](https://www.mapbox.com/tilemill/).  The maps can be styled using Mapbox TileMill and hosted on MapBox or via hosting your own tile server.
 
+All Mapbox tiles are hosted via RCO's Mapbox account
+
+![](content/images/rcomapbox_tiles.png)
+
 ## Prerequisites
 
 * Mapbox TileMill is installed.  The easiest path is to use the installs provided on the [MapBox Website](https://www.mapbox.com/tilemill/).
