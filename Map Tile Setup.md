@@ -55,7 +55,7 @@ GeoEngineers created one Esri Shapefile from the Washington Public Lands Geodata
 
 All of the Mapbox CartoCSS projects are located under the `/tiles` directory of this repository.
 
-## Public Lands Vector Map Tile Settings
+## Public Lands Map Tile Settings
 
 All CartoCSS Maps were exported to .mbtiles using the following tile extent settings:
 
