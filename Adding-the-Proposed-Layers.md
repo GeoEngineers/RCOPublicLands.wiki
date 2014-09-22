@@ -1,1 +1,1 @@
-A preliminary version of the application supporting Proposed projects was added under a new branch labeled: 
+A preliminary version of the application supporting Proposed projects was added under a new branch labeled: `enhancement-20140918-proposed`
