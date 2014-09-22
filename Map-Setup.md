@@ -16,7 +16,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 
 | Mapbox Project  |  Map ID   | Filter  | Thumbnail  |
 |---|---|---|---|
-| Washington Federal Lands  |   | PROV1=605  |   |
+| Washington Federal Lands  |   | PROVTYPE = 8  |   |
 | Washington State Parks   |   | PROV1=605  |   |
 |   |   |   |   |
 |   |   |   |   |
