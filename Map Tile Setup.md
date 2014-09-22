@@ -18,11 +18,11 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Mapbox Project  |  Map ID   | 
 |---|---|
 | Washington Federal Lands  | eeheiser.14fv42t9  
-| Washington State Parks   | eeheiser.z4mwjyvi  | PROV1=605  |   |
-| Washington DFW  |   | PROV1 = 641  |   |
-| Washington DNR Aquatic  |   | (PROV1 = 640)  AND (AQUATIC = 1)  |   |
-| Washington DNR Uplands  |   |   |   |
-| Washington City/County  |   |   |   |
+| Washington State Parks   | eeheiser.z4mwjyvi  
+| Washington DFW  |   
+| Washington DNR Aquatic  |   
+| Washington DNR Uplands  |   
+| Washington City/County  |   
 | Washington GLOBAL All Layers  |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
