@@ -11,4 +11,5 @@ All overlay layers are .geojson files.
 |---|---|
 | [WIRA](https://github.com/GeoEngineers/RCOPublicLands/blob/master/scripts/appClient/src/extensions/wrias.geojson)  |  WRIA_NR |
 | [Counties](https://github.com/GeoEngineers/RCOPublicLands/blob/master/scripts/appClient/src/extensions/counties.geojson)  |  COUNTY_NM |
+| [Leg Districts](https://github.com/GeoEngineers/RCOPublicLands/blob/master/scripts/appClient/src/extensions/counties.geojson)  |  COUNTY_NM |
 |   |   |
