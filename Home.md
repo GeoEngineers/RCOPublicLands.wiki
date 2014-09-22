@@ -2,4 +2,4 @@ Welcome to the RCO Public Lands Application Wiki.  Several pages have been devel
 
 1. [Map Tile Setup](https://github.com/GeoEngineers/RCOPublicLands/wiki/Map-Tile-Setup)
 2. [Modifying the Overlay Layers](https://github.com/GeoEngineers/RCOPublicLands/wiki/Modifying-or-Updating-Overlays)
-3. [Configuring for Google Analytics](https://github.com/GeoEngineers/RCOPublicLands/wiki/Modifying-or-Updating-Overlays)
+3. [Configuring for Google Analytics](https://github.com/GeoEngineers/RCOPublicLands/wiki/Google-Analytics)
