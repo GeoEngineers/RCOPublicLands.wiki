@@ -1,15 +1,36 @@
-How to update the statistics
+To update the statistics follow the steps below. 
 
-1. Navigate to \RCOPublicLands\scripts\appServer\src\data in the console.
-2. Find the generatejson.js file in this folder. 
-3. If you have new csv files, add them to this folder.
-4. Open the generatejson.js file
-5. Update the "targetData" json variable with your new csv targets for each type. There will be a csvTarget variable for each type (Congressional, Counties, Legistlative, Wrias, Statewide).
+1. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your file explorer.
+
+2. If you have new csv files for the statistics, add them to this folder.
+
+3. Find the **generatejson.js** file in this folder and open it in a text editor.
+
+4. Update the "**targetData**" json variable with your new csv targets for each type. There will be a **csvTarget** variable for each type (Congressional, Counties, Legistlative, Wrias, Statewide).
+
+5. You can also update the **fileName **variable to change the name of the newly created json file.
+
+5. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your command console
+
 6. Run the following commands to update each json file:
     node generatejson.js counties
     node generatejson.js congressional
     node generatejson.js legislative
     node generatejson.js wrias
     node generatejson.js statewide
+ 
+ *If you have any problems running these commands, check your csv files to make sure they are delimited with commas and that their structure matches the previous csv files that are in this folder. The statewide csv should have 3 columns in the order of Acres, Acquisition Cost, and Agency. The other types will have an order of Acres, Acquisition Cost, Name, and Agency. The code also assumes that first line has headers, if your files do not have headers, update line 84 in generatejson.js to "if(count > -1)".
 
-If you have any problems running these commands, check your csv files to make sure they are delimited with commas and that their structure matches the previous csv files that are in this folder. The statewide csv should have 3 columns in the order of Acres, Acquisition Cost, and Agency. The other types will have an order of Acres, Acquisition Cost, Name, and Agency. The code also assumes that first line has headers, so if your files do not, update line 84 in generatejson.js to "if(count > -1)".
+7. You don't have to update all stats, you can just run a single type if you wish.
+
+8. After your new file(s) are created navigate to **\RCOPublicLands\scripts\appClient\src\extensions** in your file explorer.
+
+9. On lines 13 - 17 are the variables for each type
+    BootstrapVars.sums_statewide
+    BootstrapVars.sums_counties
+    BootstrapVars.sums_congressional_districts
+    BootstrapVars.sums_wria
+    BootstrapVars.sums_legdistricts
+
+9. Update each of these variables that you created files for from each file that you created or updated by running your commands. 
+
