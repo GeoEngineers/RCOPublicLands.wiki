@@ -39,4 +39,8 @@ To upload the
 
 ## Public Lands Vector Map Tile Settings
 
-The Public Lands Vector data is tiled from zoom level 7 - 14.
+**Zoom Levels:** 7 - 15
+**Map Center:** -120.1135,47.4615,8
+**Map Bounds:** -124.8871,45.5217,-116.8891,49.0378
+**Map Scale Factor:** 1
+**Map MetaTile Size:** 2
