@@ -32,7 +32,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Conservation  | eeheiser.5c73c8fr  
 | Developed Recreation   | eeheiser.qae2ke29  
 | Habitat and Passive Recreation  |   eeheiser.79t138fr
-| Other  |   eeheiser.l1a1c3di
+| Other  |   eeheiser.i2fkcsor
 | Revenue Generating  |   eeheiser.zxsz6w29
 
 ##  Setting up the Map Projects
