@@ -9,6 +9,6 @@ All overlay layers are .geojson files.
 
 | Geojson File  | Label Field   |
 |---|---|
-| [WIRA](scripts/appClient/src/extensions/wrias.geojson)  |   |
+| [WIRA](master/scripts/appClient/src/extensions/counties.geojson)  |   |
 |   |   |
 |   |   |
