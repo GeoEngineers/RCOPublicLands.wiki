@@ -31,7 +31,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 |---|---|
 | Conservation  | eeheiser.5c73c8fr  
 | Developed Recreation   | eeheiser.qae2ke29  
-| Washington DFW  |   eeheiser.2meoecdi
+| Habitat and Passive Recreation  |   eeheiser.2meoecdi
 | Washington DNR Aquatic  |   eeheiser.l1a1c3di
 | Washington DNR Uplands  |   eeheiser.nzflayvi
 | Washington City/County  |   eeheiser.ow1jdcxr
