@@ -1,0 +1,1 @@
+The application can be configured for Google Analytics tracking.
