@@ -6,22 +6,16 @@ To update the statistics follow the steps below.
 2. If you have new csv files for the statistics, add them to this folder.
 
 
-3. Find the **generatejson.js** file in this folder and open it in a text editor.
+3. Find the **generatejson.js** file in this folder and open it in a text editing program.
 
 
-4. Update the "**targetData**" json variable (at line 9) with your new csv targets for each type. There will be a **csvTarget** variable for each type (Congressional, Counties, Legistlative, Wrias, Statewide).
+4. Update the "**targetData**" json variable (at line 9) with your new csv targets for each type. There will be a **csvTarget** variable for each type (Congressional, Counties, Legistlative, Wrias, Statewide). You can also update the **fileName** variable for each type to change the name of json file that will be created in the process. Do not change lines 42 through 45 as these are placeholders.
 
 
-5. You can also update the **fileName** variable for each type to change the name of json file that will be created in the process.
+5. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your **command console**.
 
 
-6. Do not change lines 42 through 45 as these are placeholders.
-
-
-7. Navigate to **\RCOPublicLands\scripts\appServer\src\data** in your **command console**.
-
-
-8. Run the following commands to update each type: (You can just run a single type if you wish.)
+6. Run the following commands to create the new file for each type: (You can just run a single type if you wish.)
 
     _node generatejson.js counties_
 
@@ -43,7 +37,7 @@ To update the statistics follow the steps below.
 10. Find the **washington_stats.js** file in this folder and open it in a **text editor**.
 
 
-11. On lines 13 - 17 are the variables for each type
+11. On lines 13 - 17 are the variables for each type:
 
      BootstrapVars.sums_statewide   
 
@@ -56,4 +50,15 @@ To update the statistics follow the steps below.
      BootstrapVars.sums_legdistricts
 
 
-12. Update each of these variables with the json from each file that you created. 
+12. Update each of these variables with the json from each file that you created. The files you created will be in the same folder as the washington_stats.js file. If you did not change the fileName variables in generateJson.js the files will be named the following:
+
+     _sums_congressional_districts.json_
+
+     _sums_counties.json_
+
+     _sums_legdistricts.json_
+
+     _sums_wrias.json_
+
+     _sums_statewide.json_
+
