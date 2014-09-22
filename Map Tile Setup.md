@@ -6,7 +6,7 @@ The Washington Public Lands Application maps were designed using [Mapbox TileMil
 
 All Mapbox tiles are hosted via RCO's Mapbox account
 
-![](content/images/rcomapbox_tiles.png)
+![](https://github.com/GeoEngineers/RCOPublicLands/blob/master/content/images/rcomapbox_tiles.png)
 
 ## Prerequisites
 
