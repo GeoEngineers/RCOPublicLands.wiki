@@ -1,4 +1,4 @@
-# Setting up the Public Lands Maps
+# Setting up the Public Lands Map Tiles
 
 ## Introduction
 
