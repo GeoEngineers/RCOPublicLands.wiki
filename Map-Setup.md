@@ -20,7 +20,7 @@ Owner Category
 | Washington Federal Lands  | eeheiser.14fv42t9  | PROVTYPE = 8  |   |
 | Washington State Parks   | eeheiser.z4mwjyvi  | PROV1=605  |   |
 | Washington DFW  |   | PROV1 = 641  |   |
-| Washington DNR Aquatic  |   | PROVTYPE = 6  |   |
+| Washington DNR Aquatic  |   | (PROV1 = 640)  AND (AQUATIC = 1)  |   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
