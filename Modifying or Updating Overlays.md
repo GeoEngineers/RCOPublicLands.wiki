@@ -7,7 +7,7 @@ There are several overlay layers used in the application such as:
 
 All overlay layers are .geojson files.
 
-|  GeoJson File |   |  
+|  GeoJson File | Label Field   |  
 |---|---|
 |   |   |   |   |
 |   |   |   |   |
