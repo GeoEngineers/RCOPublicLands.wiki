@@ -18,7 +18,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 |---|---|---|---|
 | Washington Federal Lands  | eeheiser.14fv42t9  | PROVTYPE = 8  |   |
 | Washington State Parks   |   | PROV1=605  |   |
-|   |   |   |   |
+| Washington DFW  |   | PROV1 = 641  |   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
