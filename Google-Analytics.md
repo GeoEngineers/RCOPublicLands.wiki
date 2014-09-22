@@ -1,1 +1,1 @@
-The application can be configured for Google Analytics tracking.
+The application can be configured for Google Analytics tracking.  Set the tracking key in the analyticsWrapper.js file.
