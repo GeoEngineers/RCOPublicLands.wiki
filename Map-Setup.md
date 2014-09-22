@@ -14,7 +14,7 @@ The Washington Public Lands Application maps were designed using [Mapbox TileMil
 There are several MapBox maps referenced via the application.  The SmartMine team had to separate each analysis layer in order to be able to support a more GIS layer table of contents control.
 
 
-| Mapbox Project  |  URL   | Description  | Thumbnail  |
+| Mapbox Project  |  Map ID   | Filter  | Thumbnail  |
 |---|---|---|---|
 | Washington Federal Lands  |   |   |   |
 | Washington State Parks   |   |   |   |
