@@ -35,6 +35,16 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Other  |   eeheiser.i2fkcsor
 | Revenue Generating  |   eeheiser.zxsz6w29
 
+**Acquisition Category**
+
+| Mapbox Project  |  Map ID   | 
+|---|---|
+| Conservation  | eeheiser.5c73c8fr  
+| Developed Recreation   | eeheiser.qae2ke29  
+| Habitat and Passive Recreation  |   eeheiser.79t138fr
+| Other  |   eeheiser.i2fkcsor
+| Revenue Generating  |   eeheiser.zxsz6w29
+
 ##  Setting up the Map Projects
 
 The Smartmine team created one Esri Shapefile from the Washington Public Lands Geodatabase.  The Shapefile references taxlot data developed by the team at the [University of Washington College of Forestry](http://www.ruraltech.org/gis/parcels/).  The MapBox TileMill Vector Data Source needs to be generated referencing this shapefile.  
