@@ -23,15 +23,15 @@ To update the statistics follow the steps below.
 
 8. Run the following commands to update each type: (You can just run a single type if you wish.)
 
-    node generatejson.js counties
+    _node generatejson.js counties_
 
-    node generatejson.js congressional
+    _node generatejson.js congressional_
 
-    node generatejson.js legislative
+    _node generatejson.js legislative_
 
-    node generatejson.js wrias
+    _node generatejson.js wrias_
 
-    node generatejson.js statewide
+    _node generatejson.js statewide_
 
  
  *If you have any problems running these commands, check your csv files to make sure they are delimited with commas and that their structure matches the previous csv files that are in this folder. The statewide csv should have 3 columns in the order of Acres, Acquisition Cost, and Agency. The other types will have an order of Acres, Acquisition Cost, Name, and Agency. The code also assumes that first line has headers, if your files do not have headers, update line 84 in generatejson.js to "if(count > -1)".
@@ -45,15 +45,15 @@ To update the statistics follow the steps below.
 
 11. On lines 13 - 17 are the variables for each type
 
-BootstrapVars.sums_statewide   
+     BootstrapVars.sums_statewide   
 
-BootstrapVars.sums_counties
+     BootstrapVars.sums_counties
 
-BootstrapVars.sums_congressional_districts
+     BootstrapVars.sums_congressional_districts
 
-BootstrapVars.sums_wria
+     BootstrapVars.sums_wria
 
-BootstrapVars.sums_legdistricts
+     BootstrapVars.sums_legdistricts
 
 
 12. Update each of these variables with the json from each file that you created. 
