@@ -41,9 +41,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 |---|---|
 | DFW Acquisitions  | eeheiser.84c84cxr  
 | DNR Acquisitions   | eeheiser.7d8wipb9  
-| Habitat and Passive Recreation  |   eeheiser.79t138fr
-| Other  |   eeheiser.i2fkcsor
-| Revenue Generating  |   eeheiser.zxsz6w29
+| Parks Acquisitions  |   eeheiser.5d0zr529
 
 ##  Setting up the Map Projects
 
