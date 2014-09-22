@@ -40,7 +40,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Mapbox Project  |  Map ID   | 
 |---|---|
 | DFW Acquisitions  | eeheiser.84c84cxr  
-| Developed Recreation   | eeheiser.qae2ke29  
+| DNR Acquisitions   | eeheiser.7d8wipb9  
 | Habitat and Passive Recreation  |   eeheiser.79t138fr
 | Other  |   eeheiser.i2fkcsor
 | Revenue Generating  |   eeheiser.zxsz6w29
