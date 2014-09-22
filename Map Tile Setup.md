@@ -29,7 +29,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 
 | Mapbox Project  |  Map ID   | 
 |---|---|
-| Washington Federal Lands  | eeheiser.14fv42t9  
+| Conservation  | eeheiser.5c73c8fr  
 | Washington State Parks   | eeheiser.z4mwjyvi  
 | Washington DFW  |   eeheiser.2meoecdi
 | Washington DNR Aquatic  |   eeheiser.l1a1c3di
