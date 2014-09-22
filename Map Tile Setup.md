@@ -23,7 +23,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Washington DNR Aquatic  |   
 | Washington DNR Uplands  |   
 | Washington City/County  |   
-| Washington GLOBAL All Layers  |   |   |   |
+| Washington GLOBAL All Layers  | eeheiser.32g1fw29 
 
 
 ##  Setting up the Map Projects
