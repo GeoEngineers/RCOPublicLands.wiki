@@ -26,11 +26,11 @@ To update the statistics follow the steps below.
 8. After your new file(s) are created navigate to **\RCOPublicLands\scripts\appClient\src\extensions** in your file explorer.
 
 9. On lines 13 - 17 are the variables for each type
-    BootstrapVars.sums_statewide
-    BootstrapVars.sums_counties
-    BootstrapVars.sums_congressional_districts
-    BootstrapVars.sums_wria
-    BootstrapVars.sums_legdistricts
+BootstrapVars.sums_statewide
+BootstrapVars.sums_counties
+BootstrapVars.sums_congressional_districts
+BootstrapVars.sums_wria
+BootstrapVars.sums_legdistricts
 
-9. Update each of these variables that you created files for from each file that you created or updated by running your commands. 
+10. Update each of these variables that you created files for from each file that you created or updated by running your commands. 
 
