@@ -17,7 +17,7 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Mapbox Project  |  URL   | Description  | Thumbnail  |
 |---|---|---|---|
 | Washington Federal Lands  |   |   |   |
-|   |   |   |   |
+| Washington State Parks   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
