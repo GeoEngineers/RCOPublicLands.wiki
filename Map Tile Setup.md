@@ -20,9 +20,9 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Washington Federal Lands  | eeheiser.14fv42t9  
 | Washington State Parks   | eeheiser.z4mwjyvi  
 | Washington DFW  |   eeheiser.2meoecdi
-| Washington DNR Aquatic  |   
-| Washington DNR Uplands  |   
-| Washington City/County  |   
+| Washington DNR Aquatic  |   eeheiser.l1a1c3di
+| Washington DNR Uplands  |   eeheiser.nzflayvi
+| Washington City/County  |   eeheiser.ow1jdcxr
 | Washington GLOBAL All Layers  | eeheiser.32g1fw29 
 
 
