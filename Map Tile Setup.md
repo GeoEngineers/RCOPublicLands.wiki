@@ -53,6 +53,8 @@ All of the Mapbox CartoCSS projects are located under the `/tiles` directory of 
 
 ## Public Lands Vector Map Tile Settings
 
+All CartoCSS Maps were exported to .mbtiles using the following tile extent settings:
+
 **Zoom Levels:** 7 - 15
 
 **Map Center:** -120.1135,47.4615,8
