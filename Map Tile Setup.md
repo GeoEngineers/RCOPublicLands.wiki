@@ -32,10 +32,9 @@ There are several MapBox maps referenced via the application.  The SmartMine tea
 | Conservation  | eeheiser.5c73c8fr  
 | Developed Recreation   | eeheiser.qae2ke29  
 | Habitat and Passive Recreation  |   eeheiser.79t138fr
-| Washington DNR Aquatic  |   eeheiser.l1a1c3di
-| Washington DNR Uplands  |   eeheiser.nzflayvi
-| Washington City/County  |   eeheiser.ow1jdcxr
-| Washington GLOBAL All Layers  | eeheiser.32g1fw29 
+| Other  |   eeheiser.l1a1c3di
+| Revenue Generating  |   eeheiser.nzflayvi
+
 ##  Setting up the Map Projects
 
 The Smartmine team created one Esri Shapefile from the Washington Public Lands Geodatabase.  The Shapefile references taxlot data developed by the team at the [University of Washington College of Forestry](http://www.ruraltech.org/gis/parcels/).  The MapBox TileMill Vector Data Source needs to be generated referencing this shapefile.  
